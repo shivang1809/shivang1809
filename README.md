@@ -7,15 +7,14 @@
     3. Replace that README.md with this file
   GitHub renders it at the top of your profile page.
 
-  Save this file as README.md — the download is named
-  github-profile-README.md only so it doesn't clash with the
-  README.md of your portfolio site.
+  The download is named github-profile-README.md only so it does
+  not clash with the README.md of your portfolio site.
 -->
 
 <h1 align="center">Shivang Yadav</h1>
 
 <p align="center">
-  <em>Desktop tools in Python, small web apps, and the occasional cipher.</em>
+  <em>I build software that runs where the problem is — desktop first, then the browser.</em>
 </p>
 
 <p align="center">
@@ -24,30 +23,48 @@
   <a href="https://github.com/shivang1809"><img src="https://img.shields.io/badge/github-shivang1809-A78BFA?style=flat-square&labelColor=0d1117" alt="GitHub"></a>
 </p>
 
-Self-taught developer in India. I build things that ship and keep working: a PyQt6 browser, a stream cipher written from scratch, a bill splitter built for a hackathon.
+```console
+$ whoami
 
-**Currently** — desktop tooling in Python, learning 3D game development in Godot, open to internships.
+shivang yadav — developer, India (IST)
+self-taught · building since 2021
+open to internships and freelance work
+```
+
+Most of what I know came from wanting something to work and not stopping until it did. I write Python when the job needs a real program, JavaScript when it needs to run in a tab, and C when the point is to understand what the machine is actually doing.
+
+I'm not trying to collect technologies. I'd rather finish one thing properly than start five.
+
+---
+
+### What I can do
+
+| | What that means | Tools |
+| --- | --- | --- |
+| **Desktop software** | Windows programs that do one job well — native windows, file handling, background threads, packaging into something you can hand to a person who doesn't have Python installed. | `Python` `PyQt6` `QtWebEngine` |
+| **Web front ends** | Pages written by hand. No framework, no build step, no bundle — just markup and CSS that survives a slow connection and a small screen. | `HTML` `CSS` `JavaScript` |
+| **Backend & serverless** | Small services that stay up: request handling, database writes, third-party integrations, deploying and keeping it deployed. | `Flask` `Postgres` `Vercel` |
+| **Systems & fundamentals** | The parts where details matter — bit-level manipulation, serialisation, ciphers, memory, why one approach is fast and another is not. | `C` `Python` |
+| **Android** | Small apps built the normal way, in Java, with Android Studio. | `Java` `Android Studio` |
+| **Games** *(in progress)* | Learning 3D game development the slow way — engine, scenes, scripting, and the maths underneath. | `Godot` `GDScript` |
+
+### How I work
+
+- **Ship something that runs.** A single file that does its job beats a framework that needs a build step to say hello.
+- **Read the source before trusting the docs.** Most answers are in the code, and the code doesn't round corners.
+- **Keep the boring parts boring.** Clear names, small functions, no cleverness that future me has to decode at 2am.
 
 ---
 
 ### By the numbers
 
-<table>
-  <tr>
-    <td valign="top" width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=shivang1809&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=7DF0B4&icon_color=6FD7FF&text_color=c9d1d9&bg_color=0d1117">
-        <img src="https://github-readme-stats.vercel.app/api?username=shivang1809&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=0969da&icon_color=0969da&text_color=1f2328&bg_color=ffffff" alt="Shivang's GitHub stats" width="100%">
-      </picture>
-    </td>
-    <td valign="top" width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shivang1809&layout=compact&langs_count=6&hide_border=true&title_color=7DF0B4&text_color=c9d1d9&bg_color=0d1117">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivang1809&layout=compact&langs_count=6&hide_border=true&title_color=0969da&text_color=1f2328&bg_color=ffffff" alt="Most used languages" width="100%">
-      </picture>
-    </td>
-  </tr>
-</table>
+<p>
+  <img src="https://img.shields.io/badge/repositories-19-7DF0B4?style=for-the-badge&labelColor=0d1117" alt="19 repositories">
+  <img src="https://img.shields.io/badge/languages-9-6FD7FF?style=for-the-badge&labelColor=0d1117" alt="9 languages">
+  <img src="https://img.shields.io/badge/building%20since-2021-A78BFA?style=for-the-badge&labelColor=0d1117" alt="Building since 2021">
+</p>
+
+Nineteen public repositories across nine languages, going back to 2021 — mostly Python, with JavaScript, C, Java and PHP making up the rest.
 
 ### Toolbox
 
@@ -80,5 +97,9 @@ Self-taught developer in India. I build things that ship and keep working: a PyQ
 ---
 
 <p align="center">
-  <sub>Selected work is pinned below · <a href="https://shivangyadav.vercel.app">shivangyadav.vercel.app</a></sub>
+  <sub>The repositories are below. The pinned ones are the ones worth opening.</sub>
+</p>
+
+<p align="center">
+  <sub><a href="https://shivangyadav.vercel.app">shivangyadav.vercel.app</a> · <a href="mailto:shivangyadav36557@gmail.com">shivangyadav36557@gmail.com</a></sub>
 </p>
