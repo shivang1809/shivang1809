@@ -59,7 +59,7 @@ I'm not trying to collect technologies. I'd rather finish one thing properly tha
 ### By the numbers
 
 <p>
-  <img src="https://img.shields.io/badge/repositories-19-7DF0B4?style=for-the-badge&labelColor=0d1117" alt="19 repositories">
+  <img src="https://img.shields.io/badge/repositories-19-7DF0B4?style=for-the-badge&labelColor=0d1117" alt="21 repositories">
   <img src="https://img.shields.io/badge/languages-9-6FD7FF?style=for-the-badge&labelColor=0d1117" alt="9 languages">
   <img src="https://img.shields.io/badge/building%20since-2021-A78BFA?style=for-the-badge&labelColor=0d1117" alt="Building since 2021">
 </p>
