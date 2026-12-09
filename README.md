@@ -43,7 +43,7 @@ I'm not trying to collect technologies. I'd rather finish one thing properly tha
 | --- | --- | --- |
 | **Desktop software** | Windows programs that do one job well — native windows, file handling, background threads, packaging into something you can hand to a person who doesn't have Python installed. | `Python` `PyQt6` `QtWebEngine` |
 | **Web front ends** | Pages written by hand. No framework, no build step, no bundle — just markup and CSS that survives a slow connection and a small screen. | `HTML` `CSS` `JavaScript` |
-| **Backend & serverless** | Small services that stay up: request handling, database writes, third-party integrations, deploying and keeping it deployed. | `Flask` `Postgres` `Vercel` |
+| **Backend & serverless** | Small services that stay up: request handling, database writes, third-party integrations, deploying and keeping it deployed. | `Flask` `Postgres` `Vercel` `PHP` |
 | **Systems & fundamentals** | The parts where details matter — bit-level manipulation, serialisation, ciphers, memory, why one approach is fast and another is not. | `C` `Python` |
 | **Android** | Small apps built the normal way, in Java, with Android Studio. | `Java` `Android Studio` |
 | **Games** *(in progress)* | Learning 3D game development the slow way — engine, scenes, scripting, and the maths underneath. | `Godot` `GDScript` |
